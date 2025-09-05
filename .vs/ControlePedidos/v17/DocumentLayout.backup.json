@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\models\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\models\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\controllers\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\controllers\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\migrations\\20250523200136_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\migrations\\20250523200136_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\controlepedidos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\controlepedidos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|c:\\users\\leand\\source\\repos\\controlepedidos\\controlepedidos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DE84586A-1FA8-4393-96E5-41F374647CB3}|ControlePedidos\\ControlePedidos.csproj|solutionrelative:controlepedidos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "ControlePedidos\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T18:55:27.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\Class.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Controllers\\Class.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\Class.cs",
+              "RelativeToolTip": "ControlePedidos\\Controllers\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T18:43:22.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "ControlePedidos\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T19:13:50.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "ControlePedidos\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T18:49:38.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ControlePedidos\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T19:57:34.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Program.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Program.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Program.cs",
+              "RelativeToolTip": "ControlePedidos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T19:41:44.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\appsettings.json",
+              "RelativeDocumentMoniker": "ControlePedidos\\appsettings.json",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\appsettings.json",
+              "RelativeToolTip": "ControlePedidos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-23T19:37:51.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Models\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\ItemPedido.cs",
+              "RelativeToolTip": "ControlePedidos\\Models\\ItemPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T18:54:23.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\Pedido.cs",
+              "RelativeToolTip": "ControlePedidos\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:24:07.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\Produto.cs",
+              "RelativeToolTip": "ControlePedidos\\Models\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:23:58.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Models\\Cliente.cs",
+              "RelativeToolTip": "ControlePedidos\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:23:44.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250523200136_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Migrations\\20250523200136_Inicial.cs",
+              "RelativeDocumentMoniker": "ControlePedidos\\Migrations\\20250523200136_Inicial.cs",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\Migrations\\20250523200136_Inicial.cs",
+              "RelativeToolTip": "ControlePedidos\\Migrations\\20250523200136_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T20:01:36.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ControlePedidos.csproj",
+              "DocumentMoniker": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\ControlePedidos.csproj",
+              "RelativeDocumentMoniker": "ControlePedidos\\ControlePedidos.csproj",
+              "ToolTip": "C:\\Users\\leand\\source\\repos\\ControlePedidos\\ControlePedidos\\ControlePedidos.csproj",
+              "RelativeToolTip": "ControlePedidos\\ControlePedidos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-21T19:21:14.163Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
